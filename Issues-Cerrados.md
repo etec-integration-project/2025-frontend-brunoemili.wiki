@@ -1,5 +1,13 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #3: Update index.md
+**Creado:** 2025-05-06T17:12:33+00:00
+**Cerrado:** 2025-05-06T17:12:42+00:00
+
+Sin descripción
+
+---
+
 ## #2: Ampliar README
 **Creado:** 2025-04-24T11:52:22+00:00
 **Cerrado:** 2025-05-05T12:34:56+00:00
