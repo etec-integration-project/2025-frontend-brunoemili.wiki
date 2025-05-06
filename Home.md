@@ -1,6 +1,6 @@
-# UM Tesorería MercadoPago Service Wiki
+# STEAM CLONE
 
-Bienvenido a la Wiki del servicio de integración con MercadoPago de UM Tesorería.
+Bienvenido a la Wiki del servicio de integración con MercadoPago de Steam clone.
 
 ## Navegación Rápida
 
